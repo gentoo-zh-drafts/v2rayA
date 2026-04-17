@@ -14,4 +14,4 @@ jobs:
       - name: Update mirror
         uses: projg2/golang-dist-mirror-action@v1
         with:
-          token: ${{ secrets.PUSH_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
